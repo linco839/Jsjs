@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Althea 💗</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffd6e8, #fff0f6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      max-width: 420px;
+      width: 90%;
+      padding: 28px;
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      text-align: center;
+      animation: float 3s ease-in-out infinite;
+    }
+    h1 {
+      color: #ff4d88;
+      margin-bottom: 10px;
+      font-size: 1.8rem;
+    }
+    .name {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #ff2f6d;
+      margin-bottom: 14px;
+    }
+    p {
+      color: #444;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 999px;
+      background: #ff4d88;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255,77,136,0.4);
+    }
+    .hidden {
+      display: none;
+      margin-top: 18px;
+      font-size: 1rem;
+      color: #ff2f6d;
+      font-weight: 500;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hello 🌷</h1>
+    <div class="name">Althea</div>
+    <p>
+      I made this little website just to say something I’ve been holding in.
+      Every time your name shows up, my day feels a bit lighter.
+      Simple moments feel special, and smiles come easier.
+    </p>
+    <p>
+      I don’t know what the future looks like, but I know this:
+      what I feel is genuine, calm, and real.
+    </p>
+    <button onclick="reveal()">Click me 💌</button>
+    <div id="message" class="hidden">
+      I like you, Althea. 🌸
+    </div>
+  </
